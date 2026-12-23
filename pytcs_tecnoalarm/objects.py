@@ -11,10 +11,10 @@ class HandshakeEntrypoint(BaseModel):
 
 class HandshakeAccount(BaseModel):
     accountId: int
-    backupDate: int
-    features: list
-    lastLogin: int
-    subscriptionDate: int
+    backupDate: None | int = None
+    features: None | list = None
+    lastLogin: None | int = None
+    subscriptionDate: None | int = None
 
 
 class HandshakeAnswer(BaseModel):
