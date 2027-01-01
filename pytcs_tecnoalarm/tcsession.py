@@ -189,3 +189,7 @@ class TCSSession(Session):
     def restore_zone(self, zone_id: int) -> None:
         r = self.put(f"/tcs/zone/{zone_id}/off", json={})
         assert r.ok
+
+    def clear_memory(self) -> None:
+        r = self.delete("/tcs/tp/memory")
+        assert r.ok
