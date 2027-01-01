@@ -189,3 +189,7 @@ class TCSSession(Session):
     def restore_zone(self, zone_id: int) -> None:
         r = self.put(f"/tcs/zone/{zone_id}/off", json={})
         assert r.ok
+
+    def keep_alive(self) -> None:
+        r = self.get("/tcs/tp/kamini")
+        assert r.ok
