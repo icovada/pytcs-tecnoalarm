@@ -18,7 +18,14 @@ from .exceptions import OTPException
 
 
 class Centrale:
-    model_prefix_map = {45: "tp888", 38: "tp042"}
+    model_prefix_map = {
+        35: "tp440",
+        36: "tp440",
+        38: "tp042",
+        39: "tp042",
+        45: "tp888",
+        46: "tp888",
+    }
     code: str
     codes: list
     description: str
