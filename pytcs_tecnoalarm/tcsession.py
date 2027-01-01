@@ -155,8 +155,8 @@ class TCSSession(Session):
         r = self.get("/tcs/remote")
         return r.json()
 
-    def get_logs(self):
-        r = self.get("/tcs/log/0")
+    def get_logs(self, page: int = 0):
+        r = self.get(f"/tcs/log/{page}")
         return TcsLogs.model_validate_json(r.text)
 
     @retry(tries=10, delay=10)
